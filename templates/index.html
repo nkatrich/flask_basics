@@ -2,28 +2,22 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Простая страница</title>
+    <title>Jinja пример</title>
 </head>
 <body>
+<h1>Привет я страница с jinja</h1>
 
-    <header>
-        <h2>Мой первый сайт</h2>
-    </header>
+<form action="/result" method="POST">
+    <label>
+        Введи имя:
+        <input type="text" name="name">
+    </label>
+    <button type="submit">Отправить</button>
+</form>
 
-    <main>
-        <h1>Добро пожаловать! {{name}}</h1>
-        {% if name == 'Roman' %}
-            <p>Ты выиграл как {{name}}</p>
-        {% elif name == 'Nikita' %}
-            <p>Ты выиграл как всегда {{name}}</p>
-        {% endif %}
-        <img src="https://picsum.photos/600/300" alt="Пример красивой картинки">
-    </main>
 
-    <footer>
-        <p>&copy; 2026 Все права защищены</p>
-    </footer>
+
+<hr>
 
 </body>
 </html>
